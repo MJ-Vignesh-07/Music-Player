@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player - Semantic HTML & CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Music Player</h1>
+    </header>
+
+    <main>
+        <section class="player-card">
+            <figure class="album-art">
+                <img src="images/album.jpg" alt="Album Art">
+                <figcaption>Now Playing</figcaption>
+            </figure>
+
+            <section class="song-info">
+                <h2 class="song-title">Midnight Dreams</h2>
+                <p class="artist-name">The Moonlight Band</p>
+            </section>
+
+            <section class="progress-section">
+                <div class="time-info">
+                    <span class="current-time">2:30</span>
+                    <span class="total-time">4:15</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </section>
+
+            <section class="controls">
+                <button class="control-btn" aria-label="Previous Song">
+                    <span class="icon">⏮</span>
+                </button>
+                <button class="control-btn play-btn" aria-label="Play">
+                    <span class="icon">▶</span>
+                </button>
+                <button class="control-btn" aria-label="Next Song">
+                    <span class="icon">⏭</span>
+                </button>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Static UI using HTML &amp; CSS</p>
+    </footer>
+</body>
+</html>
